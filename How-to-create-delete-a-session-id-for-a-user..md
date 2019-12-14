@@ -11,3 +11,5 @@ A session id is a parameter needed for requests sent to the API that send back s
 `https://jola.gq/sessid?email=<email>&password=<password>`
 
 You should replace <email> with the user email and <password> with the users password.
+
+> Please make sure that session ID are deleted before creating a new one for that user. This can by sending a request to `https://jola.gq/deletesessid?sessid=<sessid>`. Make sure that you are a replacing <sessid> with the sessid that you want to invalidate.
