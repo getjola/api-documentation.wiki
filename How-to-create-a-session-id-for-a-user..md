@@ -7,7 +7,7 @@ A session id is a parameter needed for requests sent to the API that send back s
 
 > If none of these parameters are provided the API will return `Invalid Credentials`
 
-**URL:*
+**URL:**
 `https://jola.gq/sessid?email=<email>&password=<password>
 
 You should replace <email> with the user email and <password> with the users password.
