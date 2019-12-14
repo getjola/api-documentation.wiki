@@ -12,7 +12,7 @@
 `https://jola.gq?email=<email>&sessid=<sessid>&desc=<description>&title=<title>`
 
 **Returns:**
-* good - if everything worked out fine
-* Invalid Permissions - if user is not an employer
-* Invalid Credentials - if person isn't whom the claim to be
+* `good` - if everything worked out fine
+* `Invalid Permissions` - if user is not an employer
+* `Invalid Credentials` - if person isn't whom the claim to be
 
