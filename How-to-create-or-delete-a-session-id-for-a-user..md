@@ -1,4 +1,4 @@
-# How do you create a Session ID for a user?
+# How do you create or delete a Session ID for a user?
 A session id is a parameter needed for requests sent to the API that send back sensitive information. Instead of storing the password in localStorage we can keep the sessionID.
 
 **Parameters Needed**
