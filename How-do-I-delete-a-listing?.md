@@ -7,5 +7,6 @@
 
 
 **URL:**
-`https://jola.gq/deleteListing?email=<email>&title=<title>&password=<password>` \n
+`https://jola.gq/deleteListing?email=<email>&title=<title>&password=<password>`
+
 If success the API will return `done` if not you'll get back `access denied`.
