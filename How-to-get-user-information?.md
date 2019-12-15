@@ -12,6 +12,8 @@ However, if you are needing sensitive information - you'll have to provide some 
 **URL:**
 Private: `https://jola.gq/user?email=<email>&password=<password>`
 > If none of these parameters are provided the API will return Invalid Credentials
+
+
 Public: `https://jola.gq/public/user`
 
 **Example Return Data:**
